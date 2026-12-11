@@ -16,3 +16,6 @@ frontend/dist/
 Thumbs.db
 .vscode/
 .idea/
+
+# Nested independent project repository
+smart-lost-and-found/
